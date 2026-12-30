@@ -10,6 +10,7 @@
 ## 바로 보기
 - [상세페이지 시안 v16](https://cod5591-collab.github.io/arlo-kitchen-portfolio/v16.html) (별도 저장소 [arlo-kitchen-portfolio](https://github.com/cod5591-collab/arlo-kitchen-portfolio))
 - [입사 후 기획서 (PDF, 10쪽)](00_final/윤채은_알로키친_입사후기획서_콘텐츠마케터.pdf)
+- 제출 서류 전체 (이력서·자기소개서·합본·포트폴리오): [00_final](00_final/)
 
 원본 상세 캡처와 원본 대조 자료는 저작권 때문에 올리지 않아요. 이전 버전(v8~v15) 기록은 커밋 이력에 남아 있어요.
 

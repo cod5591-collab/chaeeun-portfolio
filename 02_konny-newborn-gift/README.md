@@ -9,11 +9,12 @@
 ## 바로 보기
 - [상세페이지 모바일 v6](https://cod5591-collab.github.io/chaeeun-portfolio/02_konny-newborn-gift/01_%EC%83%81%EC%84%B8%ED%8E%98%EC%9D%B4%EC%A7%80/%EC%83%81%EC%84%B8%ED%8E%98%EC%9D%B4%EC%A7%80_%EB%AA%A8%EB%B0%94%EC%9D%BC.html) · [PC v6](https://cod5591-collab.github.io/chaeeun-portfolio/02_konny-newborn-gift/01_%EC%83%81%EC%84%B8%ED%8E%98%EC%9D%B4%EC%A7%80/%EC%83%81%EC%84%B8%ED%8E%98%EC%9D%B4%EC%A7%80_PC%EC%9B%B9.html)
 - [상세 기획서 (PDF)](01_상세페이지/상세페이지_기획서.pdf) · [입사 후 기획서 (PDF)](00_final/윤채은_코니_인플루언서마케터_입사후기획서.pdf)
+- 제출 서류 전체 (이력서·자기소개서·합본·포트폴리오): [00_final](00_final/)
 
 ## 폴더
 ```
 02_konny-newborn-gift/
-├─ 00_final/                       최종 제출용 PDF (입사 후 기획서)
+├─ 00_final/                       최종 제출본 (이력서·자소서·합본·포트폴리오·입사 후 기획서) (입사 후 기획서)
 ├─ 00_진행현황.md                 전체 계획·진행 기록
 ├─ 01_상세페이지/
 │  ├─ 상세페이지_모바일.html        최종 v6 (모바일)
